@@ -22,6 +22,7 @@ echo [%date% %time%] Clearing system memory...
 
 :: Clear memory lists
 "%RAMMAP_PATH%" -Ew -Et -Em -Es
+echo [%date% %time%] Memory cleared successfully >> "C:\RAMMap\memory_log.txt"
 
 :: Wait 5 hours (18000 seconds)
 timeout /t 18000 /nobreak >nul
